@@ -5,9 +5,30 @@
     <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>NutriPilot - AI Nutrition Assistant</title>
+    <script>
+  window.wxOConfiguration = {
+    orchestrationID: "2ba330bdd406488e837d5b0e25b72b56_7373a31d-e37d-43d8-bfe4-d661f03e1dab",
+    hostURL: "https://us-south.watson-orchestrate.cloud.ibm.com",
+    rootElementID: "wxo-chat",
+    deploymentPlatform: "ibmcloud",
+    crn: "crn:v1:bluemix:public:watsonx-orchestrate:us-south:a/2ba330bdd406488e837d5b0e25b72b56:7373a31d-e37d-43d8-bfe4-d661f03e1dab::",
+    chatOptions: {
+        agentId: "37362d6d-c008-488a-a468-3d45250258c6", 
+    }
+  };
+  setTimeout(function () {
+    const script = document.createElement('script');
+    script.src = `${window.wxOConfiguration.hostURL}/wxochat/wxoLoader.js?embed=true`;
+    script.addEventListener('load', function () {
+        wxoLoader.init();
+    });
+    document.head.appendChild(script);
+  }, 0);                     
+</script>
   </head>
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
+
